@@ -1,4 +1,4 @@
-Configuring and Installing Apache Hadoop:
+# Configuring and Installing Apache Hadoop:
 ***
 Hadoop Installation requires the following prerequisite software's.
 
