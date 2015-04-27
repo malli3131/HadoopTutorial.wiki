@@ -1,30 +1,31 @@
 # Pig Tutorial
 
 ## Pig Latin
-Pig latin is a scripting like language offred by Pig Framework:
-Pig Latin Building Blocks:
-The following are building Blocks of Pig Latin:
-1. Comments
-2. Case Sensitivity / Case Insensitivity
-3. Casting
-4. Data Types
-5. Storage Types
-6. Relations, Schemas, Fields
-7. Operators
-8. Functions
-9. Macros
-10. Pig Latin Preprocessor
-11. Pig Compiler
+Pig latin is a scripting like language offred by Pig Framework.
+
+### Pig Latin Building Blocks
+The following are building Blocks of Pig Latin
+* Comments
+* Case Sensitivity / Case Insensitivity
+* Casting
+* Data Types
+* Storage Types
+* Relations, Schemas, Fields
+* Operators
+* Functions
+* Macros
+* Pig Latin Preprocessor
+* Pig Compiler
 
 ### Comments:
 Pig Latin supports two types of comments
-1. Single line - SQL Style (--)
-2. Multi line - Java Style (/*....*/)
+* Single line - SQL Style (--)
+* Multi line - Java Style (/*....*/)
 
 ### Case Sensivity:
-Pig Latin neither case sensitive nor case insensitive. It is both, some of the things are case sensitive and some of the
-things are case insensitive.
-Case Sensitive examples are: Functions, relations, Storage types, fields etc...
+Pig Latin neither case sensitive nor case insensitive.  
+It is both, some of the things are case sensitive and some of the things are case insensitive.  
+Case Sensitive examples are: Functions, relations, Storage types, fields etc...  
 Case insensitive examples are: operators, keywords etc...
 
 ### Casting:
