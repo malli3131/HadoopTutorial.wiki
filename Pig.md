@@ -41,11 +41,10 @@ Pig Latin has two types of data types:
 2. Complex Data Types  
 Scalar data Types: These are used to hold the scalar/atomic/primitive values. Some of the scalar data types are:  
 int, long, float, double, chararray, bytearray, boolean, datetime etc..  
-Complex data Types: These are used hold the multiple values of same or different type. We have three complex data types in Pig Latin  
-They are:  
+Complex data Types: These are used hold the multiple values of same or different type. We have three complex data types in Pig Latin. They are:  
 * tuple
 * map
-* bag
+* bag  
 **Tuple:** It is an ordered collection of fields. It is denoted by (). It may conatin scalar or complex data types as it's field data types  
 **Map:** It is key-value pair association. It is denoted by [].
 **Bag:** It is an unordered collection of tuples. It is also called a relation. It is denoted by {}.  
