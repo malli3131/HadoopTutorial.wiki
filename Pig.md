@@ -45,33 +45,34 @@ Complex data Types: These are used hold the multiple values of same or different
 * tuple
 * map
 * bag  
-**Tuple:** It is an ordered collection of fields. It is denoted by (). It may conatin scalar or complex data types as it's field data types  
-**Map:** It is key-value pair association. It is denoted by [].
-**Bag:** It is an unordered collection of tuples. It is also called a relation. It is denoted by {}.  
+
+Tuple It is an ordered collection of fields. It is denoted by (). It may conatin scalar or complex data types as it's field data types  
+Map: It is key-value pair association. It is denoted by [].
+Bag: It is an unordered collection of tuples. It is also called a relation. It is denoted by {}.  
 It uses both memeory and disk to store it's data. Naturally bag is very big data type in terms of values.
 
 ### Storage Types:
-Pig Latin has seveal storage types, which are used to parse the content while reading and writing from/to File System(HDFS)
-The following are some of the Storage Types:
-Storage Type:   Read/Load   Store/Write
------------------------------------------
-PigStorage      Yes         Yes
-HBaseStorage    Yes         Yes
-JsonStorage     Yes         Yes
-BinStorage      Yes         Yes
-HCatLoader      Yes         NO
-HCatStorer      NO          Yes
-SequenceLoader  Yes         NO
-SequenceStorer  NO          Yes
-ParquetLoader   Yes         NO
-ParquetStorer   NO          Yes
-JsonStorage     Yes         Yes
-TextLoader      Yes         NO
-AvroStorage     Yes         Yes
-TrevniStorage   Yes         Yes
-AccumuloStorage Yes         Yes
-default storage type is PigStorage()
-PigStorage uses new line as record delimiter, tab as field delimiter by default.
+Pig Latin has seveal storage types, which are used to parse the content while reading and writing from/to File System(HDFS)  
+The following are some of the Storage Types:  
+Storage Type:   Read/Load   Store/Write  
+-----------------------------------------  
+PigStorage      Yes         Yes  
+HBaseStorage    Yes         Yes  
+JsonStorage     Yes         Yes  
+BinStorage      Yes         Yes  
+HCatLoader      Yes         NO  
+HCatStorer      NO          Yes  
+SequenceLoader  Yes         NO  
+SequenceStorer  NO          Yes  
+ParquetLoader   Yes         NO  
+ParquetStorer   NO          Yes  
+JsonStorage     Yes         Yes  
+TextLoader      Yes         NO  
+AvroStorage     Yes         Yes  
+TrevniStorage   Yes         Yes  
+AccumuloStorage Yes         Yes  
+default storage type is PigStorage()  
+PigStorage uses new line as record delimiter, tab as field delimiter by default.  
 
 ### Relations, Schemas, Fields:
 **Realtion:** A relation is a bag. It is also a variable to reference the pig latin statements. In pig script, for all pig latin statements
