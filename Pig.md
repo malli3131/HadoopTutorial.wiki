@@ -47,15 +47,14 @@ Complex data Types: These are used hold the multiple values of same or different
 * bag  
 
 Tuple It is an ordered collection of fields. It is denoted by (). It may conatin scalar or complex data types as it's field data types  
-Map: It is key-value pair association. It is denoted by [].
+Map: It is key-value pair association. It is denoted by [].  
 Bag: It is an unordered collection of tuples. It is also called a relation. It is denoted by {}.  
 It uses both memeory and disk to store it's data. Naturally bag is very big data type in terms of values.
 
 ### Storage Types:
 Pig Latin has seveal storage types, which are used to parse the content while reading and writing from/to File System(HDFS)  
 The following are some of the Storage Types:  
-Storage Type:   Read/Load   Store/Write  
------------------------------------------  
+Storage Type:   Read/Load   Store/Write    
 PigStorage      Yes         Yes  
 HBaseStorage    Yes         Yes  
 JsonStorage     Yes         Yes  
