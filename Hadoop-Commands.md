@@ -30,6 +30,8 @@ The list of commands are broadly classified into three categories
    * namenode - To run Namenode on Master machine
    * secondarynamenode - To run Secondary Namenode
    * namenode -format     format the DFS filesystem
+   * oiv      apply the offline fsimage viewer to an fsimage
+   * oev      apply the offline edits viewer to an fsimage
 
 ***
 
